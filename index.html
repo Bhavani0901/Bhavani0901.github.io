@@ -1,284 +1,33 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bhavani P.S. | Data analytics portfolio featuring Python, Excel, Power BI and customer analytics projects.">
 <title>Bhavani P.S. | Data Analytics Portfolio</title>
-
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #17243b;
-}
-
-nav {
-    background: #0f172a;
-    padding: 20px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-nav h2 {
-    color: #ffffff;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 8px;
-}
-
-nav a:hover {
-    color: #60a5fa;
-}
-
-.hero {
-    background: linear-gradient(135deg, #0f172a, #1e3a8a);
-    color: white;
-    padding: 100px 8%;
-    text-align: center;
-}
-
-.hero h1 {
-    font-size: 48px;
-    margin-bottom: 15px;
-}
-
-.hero h2 {
-    color: #93c5fd;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-.btn {
-    display: inline-block;
-    background: #2563eb;
-    color: white;
-    padding: 12px 25px;
-    border-radius: 8px;
-    text-decoration: none;
-    margin-top: 25px;
-}
-
-.btn:hover {
-    background: #1d4ed8;
-}
-
-section {
-    padding: 55px 8%;
-}
-
-section h2 {
-    font-size: 30px;
-    color: #1e3a8a;
-    margin-bottom: 25px;
-}
-
-section p {
-    line-height: 1.8;
-}
-
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.skill {
-    background: #dbeafe;
-    color: #1e3a8a;
-    padding: 12px 20px;
-    border-radius: 20px;
-    font-weight: bold;
-}
-
-.projects {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 22px;
-}
-
-.project {
-    background: white;
-    border-radius: 14px;
-    padding: 25px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    border-top: 4px solid #2563eb;
-}
-
-.project h3 {
-    color: #1e3a8a;
-    margin-bottom: 12px;
-}
-
-.project p {
-    margin-bottom: 12px;
-}
-
-.project a {
-    color: #2563eb;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-footer {
-    background: #0f172a;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-@media (max-width: 600px) {
-    .hero h1 {
-        font-size: 34px;
-    }
-    nav {
-        justify-content: center;
-    }
-}
+:root{--navy:#101c32;--navy2:#1b3050;--blue:#2459a9;--accent:#74b7ed;--ink:#17243b;--muted:#526276;--paper:#f4f6fa;--white:#fff;--line:#dce3ed;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #4e9ce3;outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2} .wrap{width:min(1120px,90%);margin:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:white;padding:10px;z-index:10}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #34445c}nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:70px;flex-wrap:wrap;padding:12px 0}.brand{font-weight:750;color:white;font-size:1.2rem;letter-spacing:.02em}.navlinks{display:flex;flex-wrap:wrap;gap:8px 22px}.navlinks a{color:#e3eaf4;font-size:.92rem;font-weight:550}.navlinks a:hover{color:var(--accent)}
+.hero{background:linear-gradient(120deg,#101c32 0%,#1b3050 65%,#264b78 100%);color:white;position:relative;overflow:hidden;padding:90px 0 96px}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid #ffffff20;border-radius:50%;right:-170px;top:-160px;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff06;pointer-events:none}.eyebrow{font-size:.78rem;letter-spacing:.17em;text-transform:uppercase;font-weight:750;color:var(--blue)}.hero .eyebrow{color:#a8d4ff}.hero h1{font-size:clamp(2.8rem,7vw,5.3rem);letter-spacing:-.045em;margin:14px 0 8px}.hero h2{font-size:clamp(1.3rem,3vw,2rem);font-weight:500;color:#b9d9ff}.hero p{max-width:660px;margin:20px 0 28px;color:#e0e9f5;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;padding:11px 21px;font-weight:650;transition:background .2s,transform .2s}.btn:hover{text-decoration:none;transform:translateY(-2px)}.primary{background:#dcecff;color:#102441}.primary:hover{background:white}.secondary{border:1px solid #a9bed8;color:white}.secondary:hover{background:#ffffff15}
+section{padding:66px 0}.section-head{margin-bottom:26px}.section-head h2{font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.035em;margin-top:7px}.section-head p{color:var(--muted);margin-top:8px}.about{background:var(--white)}.about p{max-width:850px;color:var(--muted);margin-bottom:12px}.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:white;border:1px solid var(--line);border-radius:100px;padding:8px 17px;font-size:.95rem;font-weight:600;color:var(--navy2)}.projects-section{background:white}.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px}.project{border:1px solid var(--line);border-radius:var(--radius);background:var(--white);box-shadow:0 5px 20px #17243b0a;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}.project:hover{transform:translateY(-3px);box-shadow:0 10px 25px #17243b14}.project-top{background:linear-gradient(120deg,#e7eef8,#d6e4f5);padding:20px 24px;color:var(--navy2);display:flex;justify-content:space-between;align-items:center;min-height:72px}.project-top svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.project-top span{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.project-body{padding:24px;display:flex;flex-direction:column;flex:1;gap:14px}.project h3{font-size:1.25rem;letter-spacing:-.02em}.project p{font-size:.96rem;color:var(--muted)}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{font-size:.78rem;font-weight:600;background:#edf2f9;color:#344c70;padding:4px 9px;border-radius:6px}.project-link{margin-top:auto;padding-top:6px;font-weight:700}.contact{background:var(--navy2);color:white}.contact .eyebrow{color:#a8d4ff}.contact p{color:#e0e9f5;margin-bottom:20px}.contact .section-head{margin-bottom:12px}footer{background:var(--navy);color:#c9d5e6;text-align:center;padding:20px;font-size:.88rem}
+@media(max-width:650px){nav{position:static}.navlinks{gap:8px 14px}.hero{padding:65px 0}.hero p{font-size:1rem}section{padding:46px 0}html{scroll-padding-top:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
-
 <body>
-
-<nav>
-    <h2>Bhavani P.S.</h2>
-    <div>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
-
-<div class="hero" id="home">
-    <h1>Bhavani P.S.</h1>
-    <h2>Aspiring Data Analyst</h2>
-    <p>
-        Turning raw data into meaningful business insights
-        using Python, SQL, Excel and Power BI.
-    </p>
-    <a class="btn" href="#projects">Explore Projects</a>
-</div>
-
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am a 2026 Electronics and Communication Engineering
-        graduate with a CGPA of 8.73. I am passionate about
-        data analytics, business intelligence and solving
-        real-world business problems through data.
-    </p>
-    <p>
-        I have hands-on project experience in data cleaning,
-        exploratory data analysis, SQL querying, dashboard
-        development, customer segmentation and churn prediction.
-    </p>
-</section>
-
-<section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills">
-        <span class="skill">Python</span>
-        <span class="skill">SQL</span>
-        <span class="skill">Power BI</span>
-        <span class="skill">Excel</span>
-        <span class="skill">Pandas</span>
-        <span class="skill">NumPy</span>
-        <span class="skill">DAX</span>
-        <span class="skill">Data Visualization</span>
-        <span class="skill">Machine Learning</span>
-        <span class="skill">GitHub</span>
-    </div>
-</section>
-
-<section id="projects">
-    <h2>Featured Projects</h2>
-
-    <div class="projects">
-
-        <div class="project">
-            <h3>Customer Segmentation & Churn Prediction</h3>
-            <p>
-                End-to-end customer analytics using RFM
-                segmentation, machine learning and
-                interactive Power BI dashboards.
-            </p>
-            <p><b>Tools:</b> Python, Power BI, ML</p>
-            <a href="https://github.com/Bhavani0901">
-                View GitHub Projects →
-            </a>
-        </div>
-
-        <div class="project">
-            <h3>Coffee Shop Sales Analysis</h3>
-            <p>
-                Analysed sales transactions to identify
-                revenue trends, customer purchasing patterns
-                and top-performing products.
-            </p>
-            <p><b>Tools:</b> Python, Pandas</p>
-            <a href="https://github.com/Bhavani0901/coffee-shop-sales-analysis">
-                View Project →
-            </a>
-        </div>
-
-        <div class="project">
-            <h3>Indian Retail Sales Analysis</h3>
-            <p>
-                Analysed retail sales, customer behaviour
-                and business performance using SQL queries.
-            </p>
-            <p><b>Tools:</b> MySQL</p>
-            <a href="https://github.com/Bhavani0901">
-                View GitHub Projects →
-            </a>
-        </div>
-
-        <div class="project">
-            <h3>Retail Sales Dashboard</h3>
-            <p>
-                Developed an interactive business dashboard
-                to track sales, orders, customers and
-                regional performance.
-            </p>
-            <p><b>Tools:</b> Power BI, DAX</p>
-            <a href="https://github.com/Bhavani0901">
-                View GitHub Projects →
-            </a>
-        </div>
-
-    </div>
-</section>
-
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Open to entry-level Data Analyst and MIS opportunities.</p>
-    <a class="btn" href="https://github.com/Bhavani0901">
-        GitHub Profile
-    </a>
-</section>
-
-<footer>
-    <p>© 2027 Bhavani P.S. | Data Analytics Portfolio</p>
-</footer>
-
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#home">Bhavani P.S.</a><div class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+<main id="main">
+<div class="hero" id="home"><div class="wrap"><div class="eyebrow">Data Analytics Portfolio</div><h1>Bhavani P.S.</h1><h2>Aspiring Data Analyst</h2><p>Turning raw data into meaningful business insights through Python, Excel, SQL and Power BI.</p><div class="actions"><a class="btn primary" href="#projects">Explore Projects →</a><a class="btn secondary" href="#contact">Get in Touch</a></div></div></div>
+<section class="about" id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">Introduction</div><h2>About Me</h2></div><p>I am a 2026 Electronics and Communication Engineering graduate with a CGPA of 8.73, interested in data analytics and business intelligence.</p><p>Through hands-on projects, I have worked on data cleaning, exploratory analysis, customer segmentation, churn prediction and interactive dashboards. I am seeking entry-level Data Analyst and MIS opportunities.</p></div></section>
+<section id="skills"><div class="wrap"><div class="section-head"><div class="eyebrow">Toolkit</div><h2>Technical Skills</h2></div><div class="skills"><span class="skill">Python</span><span class="skill">SQL</span><span class="skill">Excel</span><span class="skill">Power BI</span><span class="skill">Pandas</span><span class="skill">NumPy</span><span class="skill">DAX</span><span class="skill">Data Visualization</span><span class="skill">Machine Learning</span><span class="skill">GitHub</span></div></div></section>
+<section class="projects-section" id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected Work</div><h2>Featured Projects</h2><p>Explore my analytics projects and source repositories.</p></div><div class="projects">
+<article class="project"><div class="project-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M2 20v-2a7 7 0 0 1 14 0v2M16 4a3 3 0 0 1 0 6M18 13a6 6 0 0 1 4 6v1"/></svg><span>Customer Analytics</span></div><div class="project-body"><h3>Customer Segmentation &amp; Churn Prediction</h3><p>End-to-end customer analytics using RFM segmentation, machine learning and interactive Power BI dashboards to explore customer behaviour and churn risk.</p><div class="tags"><span class="tag">Python</span><span class="tag">RFM</span><span class="tag">ML</span><span class="tag">Power BI</span></div><a class="project-link" href="https://github.com/Bhavani0901/Customer-Segmentation-and-Churn-Prediction" target="_blank" rel="noopener noreferrer">View Project ↗</a></div></article>
+<article class="project"><div class="project-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v7a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 9h2a3 3 0 0 1 0 6h-2M7 2v3M11 2v3M15 2v3M2 22h18"/></svg><span>Python Analysis</span></div><div class="project-body"><h3>Coffee Shop Sales Analysis – Python</h3><p>Analysed sales transactions with Python and Pandas to explore revenue trends, product performance and purchasing patterns.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">EDA</span></div><a class="project-link" href="https://github.com/Bhavani0901/coffee-shop-sales-analysis" target="_blank" rel="noopener noreferrer">View Project ↗</a></div></article>
+<article class="project"><div class="project-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 17v-5h3v5M12 17V8h3v9M17 17V4h3v13"/></svg><span>Excel Dashboard</span></div><div class="project-body"><h3>Coffee Shop Sales Analysis – Excel</h3><p>Created an interactive Excel dashboard using Pivot Tables to analyse sales performance and revenue trends.</p><div class="tags"><span class="tag">Excel</span><span class="tag">Pivot Tables</span><span class="tag">Dashboard</span></div><a class="project-link" href="https://github.com/Bhavani0901/coffee-shop-sales-analysis-excel" target="_blank" rel="noopener noreferrer">View Project ↗</a></div></article>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Connect</div><h2>Contact Me</h2></div><p>Open to entry-level Data Analyst and MIS opportunities.</p><div class="actions"><a class="btn primary" href="https://github.com/Bhavani0901" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div></div></section>
+</main>
+<footer>© 2027 Bhavani P.S. · Data Analytics Portfolio</footer>
 </body>
 </html>
